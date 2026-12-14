@@ -1,0 +1,6 @@
+Despliegue de prueba — Gestor Documental Chorombo Bajo
+Servidor: http://127.0.0.1:4173 (solo local)
+/ -> HTTP 200
+/api/tipos-documento -> HTTP 200
+/api/documentos -> HTTP 200
+/api/documentos/1 -> HTTP 200

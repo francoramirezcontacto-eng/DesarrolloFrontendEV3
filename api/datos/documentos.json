@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "titulo": "Coordinación de actividades internas",
+    "tipo_id": 1,
+    "fecha": "2026-11-04",
+    "referencia": "MEM-001",
+    "descripcion": "Distribución de tareas de apoyo para actividades escolares de ejemplo."
+  },
+  {
+    "id": 2,
+    "titulo": "Solicitud de materiales de oficina",
+    "tipo_id": 2,
+    "fecha": "2026-11-06",
+    "referencia": "OFI-002",
+    "descripcion": "Solicitud referencial de materiales para labores administrativas."
+  },
+  {
+    "id": 3,
+    "titulo": "Reunión informativa de apoderados",
+    "tipo_id": 3,
+    "fecha": "2026-11-11",
+    "referencia": "CIT-003",
+    "descripcion": "Citación ficticia de carácter general, sin información de estudiantes."
+  },
+  {
+    "id": 4,
+    "titulo": "Acuerdos de organización anual",
+    "tipo_id": 4,
+    "fecha": "2026-11-14",
+    "referencia": "ACU-004",
+    "descripcion": "Registro ilustrativo de acuerdos generales de organización escolar."
+  },
+  {
+    "id": 5,
+    "titulo": "Reunión de coordinación comunal",
+    "tipo_id": 5,
+    "fecha": "2026-11-18",
+    "referencia": "REU-005",
+    "descripcion": "Resumen de una reunión institucional ficticia de coordinación."
+  },
+  {
+    "id": 6,
+    "titulo": "Solicitud de permiso administrativo",
+    "tipo_id": 6,
+    "fecha": "2026-11-21",
+    "referencia": "PER-006",
+    "descripcion": "Ejemplo de permiso administrativo sin identificación personal."
+  },
+  {
+    "id": 7,
+    "titulo": "Calendario de mantención preventiva",
+    "tipo_id": 1,
+    "fecha": "2026-11-24",
+    "referencia": "MEM-007",
+    "descripcion": "Coordinación referencial de revisiones de infraestructura."
+  },
+  {
+    "id": 8,
+    "titulo": "Consulta sobre recursos educativos",
+    "tipo_id": 2,
+    "fecha": "2026-11-27",
+    "referencia": "OFI-008",
+    "descripcion": "Oficio ilustrativo relacionado con materiales didácticos."
+  },
+  {
+    "id": 9,
+    "titulo": "Encuentro general con apoderados",
+    "tipo_id": 3,
+    "fecha": "2026-12-01",
+    "referencia": "CIT-009",
+    "descripcion": "Invitación genérica a reunión de apoderados, con datos ficticios."
+  },
+  {
+    "id": 10,
+    "titulo": "Acuerdos de apoyo pedagógico",
+    "tipo_id": 4,
+    "fecha": "2026-12-03",
+    "referencia": "ACU-010",
+    "descripcion": "Compromisos simulados para mejorar los procesos educativos."
+  },
+  {
+    "id": 11,
+    "titulo": "Minuta de coordinación territorial",
+    "tipo_id": 5,
+    "fecha": "2026-12-05",
+    "referencia": "REU-011",
+    "descripcion": "Síntesis referencial de una reunión con actores de la comuna."
+  },
+  {
+    "id": 12,
+    "titulo": "Permiso para trámite institucional",
+    "tipo_id": 6,
+    "fecha": "2026-12-09",
+    "referencia": "PER-012",
+    "descripcion": "Registro ficticio de autorización administrativa general."
+  }
+]

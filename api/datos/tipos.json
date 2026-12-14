@@ -1,0 +1,8 @@
+[
+ {"id":1,"nombre":"Memo"},
+ {"id":2,"nombre":"Oficio"},
+ {"id":3,"nombre":"Citación de apoderados"},
+ {"id":4,"nombre":"Acuerdo de apoderados"},
+ {"id":5,"nombre":"Reunión comunal"},
+ {"id":6,"nombre":"Permiso administrativo"}
+]

@@ -1,0 +1,20 @@
+{
+  "total": 13,
+  "verificaciones": [
+    "Listado y paginación inicial",
+    "GET detalle y ventana accesible",
+    "Escape cierra ventana",
+    "Validaciones evitan crear registros incompletos",
+    "POST crea y persiste registro",
+    "PUT actualiza registro",
+    "Filtro por tipo",
+    "Búsqueda con espera evita solicitudes redundantes",
+    "DELETE elimina el registro",
+    "El listado se recupera tras borrar y limpiar la búsqueda",
+    "Sin errores JavaScript",
+    "Vista adaptable 390 px",
+    "Vista adaptable 768 px"
+  ],
+  "entorno": "Chromium, DOM Vue con archivos inyectados; rutas HTTP respondidas por servidor Node local",
+  "nota": "Pruebas técnicas, no entrevistas con usuarios externos."
+}

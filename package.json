@@ -1,0 +1,12 @@
+{
+ "name": "gestor-documental-chorombo-bajo",
+ "version": "1.0.0",
+ "private": true,
+ "description": "Frontend de gestión documental con Vue 3 y API local de prueba",
+ "scripts": {
+   "start": "node servidor.js",
+   "test": "node --test pruebas/api.test.js"
+ },
+ "engines": {"node": ">=18"},
+ "license": "UNLICENSED"
+}

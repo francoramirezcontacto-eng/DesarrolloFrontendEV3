@@ -1,0 +1,9 @@
+{
+  "elementos_listado_inicial": 8,
+  "total_documentos_inicial": 12,
+  "caracteres_ingresados": 12,
+  "solicitudes_listado_durante_escritura": 1,
+  "estrategia_busqueda": "Espera de 300 ms y cancelación de peticiones anteriores.",
+  "estrategia_paginacion": "El servidor devuelve como máximo 8 registros por página.",
+  "observacion": "Sin espera, la implementación inmediata podría emitir una consulta por evento de entrada; el valor de comparación es teórico, no una medición previa."
+}
